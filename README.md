@@ -32,12 +32,3 @@ streamlit run app.py
 4. Klik **Create app** → pilih repository Anda → branch `main` → Main file path: `app.py` → klik **Deploy**.
 5. Setelah live, salin URL `https://<nama-app>.streamlit.app/` untuk dikumpulkan sesuai format jawaban UAS.
 
-## 📝 Format Jawaban UAS
-```text
-NAMA        : SEAN RAAF RAMADHAN
-NIM         : 241011401695
-KODE KELAS  : 05TPLK004
-DATASET     : CALIFORNIA HOUSING DATASET
-
-California Housing Streamlit Link : https://<nama-app>.streamlit.app/
-```
