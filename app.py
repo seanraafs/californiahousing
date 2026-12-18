@@ -278,11 +278,23 @@ with st.sidebar:
         ridge_alpha = st.select_slider("Ridge: alpha (L2)", options=[0.1, 1.0, 5.0, 10.0, 50.0, 100.0], value=10.0)
 
     st.divider()
-    with st.expander("👤 Identitas Mahasiswa (UAS)", expanded=True):
-        mhs_nama = st.text_input("Nama", value="Sean Raaf Ramadhan")
-        mhs_nim = st.text_input("NIM", value="241011401695")
-        mhs_kelas = st.text_input("Kode Kelas", value="05TPLK004")
-        st.caption(f"Dataset: California Housing ({len(raw_df):,} baris)")
+    mhs_nama = "Sean Raaf Ramadhan"
+    mhs_nim = "241011401695"
+    mhs_kelas = "05TPLK004"
+    st.markdown(
+        f"""
+        <div style="background:#0F172A; border:1px solid rgba(20,184,166,0.3); border-radius:12px; padding:0.9rem 1rem;">
+            <div style="font-size:0.75rem; color:#5EEAD4; font-weight:700; letter-spacing:0.06em; text-transform:uppercase; margin-bottom:0.45rem;">
+                👤 Disusun Oleh
+            </div>
+            <div style="font-size:0.95rem; font-weight:700; color:#F8FAFC; margin-bottom:0.2rem;">{mhs_nama}</div>
+            <div style="font-size:0.83rem; color:#CBD5E1;">NIM: <strong>{mhs_nim}</strong></div>
+            <div style="font-size:0.83rem; color:#CBD5E1;">Kelas: <strong>{mhs_kelas}</strong></div>
+            <div style="font-size:0.78rem; color:#94A3B8; margin-top:0.4rem;">Dataset: California Housing ({len(raw_df):,} baris)</div>
+        </div>
+        """,
+        unsafe_allow_html=True,
+    )
 
 # Apply EDA filter
 filtered_df = raw_df[
